@@ -1,0 +1,10 @@
+{
+  "id": "tabletop-calendar",
+  "name": "Tabletop Calendar",
+  "version": "0.1.1",
+  "minAppVersion": "1.7.0",
+  "description": "Ручной игровой календарь и часы для настольных ролевых игр.",
+  "author": "Tabletop Calendar",
+  "isDesktopOnly": false,
+  "authorUrl": "https://github.com/oodrug"
+}
